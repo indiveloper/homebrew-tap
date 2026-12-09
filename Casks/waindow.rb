@@ -1,6 +1,6 @@
 cask "waindow" do
-  version "1.14.0"
-  sha256 "a560ed69e423627d21e236eafdefeb5b4a39f5abb792ca65b92cc53c9536bf48"
+  version "1.15.0"
+  sha256 "db25b95d0557cd6b6bfb8d3b8503ddd3c25477e47aeddd2d5b2da61d1e257444"
 
   url "https://github.com/indiveloper/waindow-releases/releases/download/v#{version}/Waindow-#{version}.zip",
       verified: "github.com/indiveloper/waindow-releases/"
